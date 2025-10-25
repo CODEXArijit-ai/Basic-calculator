@@ -1,0 +1,32 @@
+
+#include<stdio.h>
+int main()
+{
+    float num1,num2;
+    char oper;
+    printf ("Enter the number1 -");
+    scanf("%f",&num1);
+    printf ("Enter the number2 -");
+    scanf("%f",&num2);
+    printf("Enter the operation to perform\n");
+    scanf(" %c",&oper);
+    switch (oper)
+    {
+        case '+':
+        printf("The addition of two number is %f\n", num1+num2);
+        break;
+        case '-':
+        printf("The subtraction of two number is %f\n", num1-num2);
+        break;
+        case '*':
+        printf("The multiplicatin of two number is %f\n", num1*num2);
+        break;
+        case '/':
+        printf("The division of two number is %f\n", num1/num2);
+        break;
+        default:
+        printf("WRONG INPUT\n");
+    }
+    return 0;
+    
+}
